@@ -34,7 +34,7 @@ Quota windows depend on the MiniMax plan and model. This plugin displays what Mi
 Download the prebuilt package from [GitHub Releases](https://github.com/jiangyuyi/dsh-minimax-quota/releases) through DSH, or add the asset to a `dsh web` / custom profile:
 
 ```sh
-dsh plugin --profile web add https://github.com/jiangyuyi/dsh-minimax-quota/releases/download/v1.0.0/jiangyuyi-dsh-minimax-quota-1.0.0.tgz
+dsh plugin --profile web add https://github.com/jiangyuyi/dsh-minimax-quota/releases/download/v1.0.1/jiangyuyi-dsh-minimax-quota-1.0.1.tgz
 ```
 
 Replace `web` with your profile name. **DSH Desktop manages its own `desktop` profile**: use its Plugins → Add plugin UI and select the local package directory.

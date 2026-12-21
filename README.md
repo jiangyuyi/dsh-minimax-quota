@@ -34,7 +34,7 @@
 当前版本发布在 [GitHub Releases](https://github.com/jiangyuyi/dsh-minimax-quota/releases)。在 `dsh web` 或自定义 profile 中可直接安装发布的 tarball：
 
 ```sh
-dsh plugin --profile web add https://github.com/jiangyuyi/dsh-minimax-quota/releases/download/v1.0.0/jiangyuyi-dsh-minimax-quota-1.0.0.tgz
+dsh plugin --profile web add https://github.com/jiangyuyi/dsh-minimax-quota/releases/download/v1.0.1/jiangyuyi-dsh-minimax-quota-1.0.1.tgz
 ```
 
 把 `web` 换成你的 profile 名称。**DSH Desktop 的 `desktop` profile 由应用管理**：请在桌面端「插件 → 添加插件」中选择本地插件目录，或按应用提供的安装入口操作。
