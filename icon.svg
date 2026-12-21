@@ -1,0 +1,12 @@
+<svg width="36" height="36" viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="mmq-icon-gauge" x1="7" y1="9" x2="29" y2="26" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#60A5FA"/>
+      <stop offset="1" stop-color="#2DD4BF"/>
+    </linearGradient>
+  </defs>
+  <path d="M28.5 23.5A12 12 0 1 0 7.5 23.5" stroke="url(#mmq-icon-gauge)" stroke-width="3.4" stroke-linecap="round"/>
+  <rect x="11" y="12.4" width="14" height="3.7" rx="1.85" fill="#3B82F6"/>
+  <rect x="11" y="18.7" width="9.3" height="3.7" rx="1.85" fill="#14B8A6"/>
+  <circle cx="27.8" cy="23.2" r="2.15" fill="#22C5B5"/>
+</svg>

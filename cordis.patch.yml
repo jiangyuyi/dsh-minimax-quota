@@ -1,0 +1,4 @@
+- insert:
+    - id: minimax-quota
+      name: '@jiangyuyi/dsh-minimax-quota'
+      config: {}

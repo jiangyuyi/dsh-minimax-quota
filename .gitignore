@@ -1,0 +1,12 @@
+node_modules/
+coverage/
+dist/
+*.tgz
+*.log
+.env
+.env.*
+!.env.example
+.qa/
+.plugin-market-cache/
+.DS_Store
+Thumbs.db

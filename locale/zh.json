@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "MiniMax 套餐余量",
+    "description": "仅在当前会话选用 MiniMax 提供方（例如 minimax-cn）下的模型时，在输入框下方显示套餐的 5 小时与周剩余额度。点击余量可查看已用比例、重置时间和倒计时，并可手动刷新。复用 DeepSeek Harness 已保存的套餐订阅 API Key，无需另外填写；停用插件后入口随即消失。"
+  }
+}

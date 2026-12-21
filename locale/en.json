@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "MiniMax plan quota",
+    "description": "Shows the remaining 5-hour and weekly MiniMax plan quota under the composer only while the current session uses a model routed through a MiniMax provider such as minimax-cn. Click the reading for used percentages, reset times, a countdown, and a manual refresh. Reuses the subscription API key already stored in DeepSeek Harness; disabling the plugin removes the indicator."
+  }
+}

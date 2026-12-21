@@ -1,0 +1,68 @@
+{
+  "name": "@jiangyuyi/dsh-minimax-quota",
+  "version": "1.0.0",
+  "description": "Shows the MiniMax subscription's remaining 5-hour and weekly quotas below the DeepSeek Harness composer when a MiniMax-routed model is selected.",
+  "type": "module",
+  "license": "MIT",
+  "author": "jiangyuyi",
+  "homepage": "https://github.com/jiangyuyi/dsh-minimax-quota#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/jiangyuyi/dsh-minimax-quota.git"
+  },
+  "bugs": {
+    "url": "https://github.com/jiangyuyi/dsh-minimax-quota/issues"
+  },
+  "keywords": [
+    "dsh-plugin",
+    "deepseek-harness",
+    "dsh",
+    "minimax",
+    "coding-plan",
+    "quota",
+    "usage"
+  ],
+  "engines": {
+    "dsh": "^0.3.0-rc.3",
+    "node": ">=20"
+  },
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "lib/quota.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "icon.svg",
+    "README.md",
+    "README.en.md",
+    "CHANGELOG.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "test": "node --test test/quota.test.mjs test/host.test.mjs",
+    "check": "node --check index.js && node --check client.js && node --check lib/quota.js",
+    "prepublishOnly": "npm test"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": [
+        "@deepseek-ai/dsh-client-locale",
+        "@deepseek-ai/dsh-client-ui-conversation"
+      ]
+    }
+  }
+}

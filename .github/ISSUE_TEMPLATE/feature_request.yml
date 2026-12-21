@@ -1,0 +1,29 @@
+name: 功能建议
+description: 提议新的显示方式、兼容范围或使用体验改进
+title: "[Feature] "
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: 想解决的使用场景
+      description: 请描述当前遇到的限制，以及为什么现有行为不够用。
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: 建议的行为
+      placeholder: 可以描述期望看到的读数、交互、配置或兼容格式。
+    validations:
+      required: true
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: 考虑过的替代方式
+  - type: checkboxes
+    id: boundaries
+    attributes:
+      label: 范围确认
+      options:
+        - label: 建议不要求在仓库、Issue 或插件配置中保存真实 API Key。
+          required: true
