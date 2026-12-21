@@ -817,7 +817,7 @@ window.__ModuleLoader__.load({
 
     function QuotaDock(props) {
       const t = props.t;
-      const Portal = props.useDocumentPortal;
+      const Portal = props.useDocumentPortal();
       const projection = props.useProjection('modelSelection');
       const selection = projection && (projection.next || projection.lastUsed);
       const provider = selection && selection.provider ? selection.provider : null;

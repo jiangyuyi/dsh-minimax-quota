@@ -111,7 +111,8 @@ The suite uses Node's built-in `node:test`: 11 response-normalization tests and 
 ### Verification scope
 
 - Live-tested on Windows in DSH Desktop `0.3.0-rc.3`: selecting `minimax-cn` / `DeepSeek-Flash` shows real subscription readings (for example, 100% remaining in the 5-hour window and 22% remaining weekly), updating automatically as usage is consumed.
-- The compact dock was inspected in a real light-theme window. The details popover's focus handling, collision fallbacks, refresh/retry states, and theme variables were reviewed statically; a full interactive popover screenshot and macOS/Linux/older-DSH testing remain open. Feedback from real-device runs is welcome.
+- Live-checked in DSH Desktop with the light theme: clicking either the rightmost chevron or the quota reading opens the details popover; clicking the rotated chevron again collapses it. The Refresh button updates the fetch time and countdowns, and Escape closes the popover and returns to the trigger. The chevron is the expand/collapse indicator and flips upward while the panel is open.
+- Dark theme, narrow screens, soft-keyboard layout, and error/stale states were mainly reviewed statically. Feedback from real-device runs is welcome.
 
 ## Contributing and license
 

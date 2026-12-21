@@ -2,6 +2,12 @@
 
 本项目遵循 [Keep a Changelog](https://keepachangelog.com/zh-CN/1.1.0/) 的结构，版本号遵循 [Semantic Versioning](https://semver.org/lang/zh-CN/)。
 
+## [Unreleased]
+
+### Fixed
+
+- 修复详情弹层未挂载的问题：`useDocumentPortal` 是返回 Portal 组件的 Hook，现在先调用 Hook 再渲染返回的组件。最右侧箭头及读数主体的展开/收起、手动刷新和 `Escape` 关闭已重新可用。
+
 ## [1.0.0] - 2026-12-21
 
 ### Added
