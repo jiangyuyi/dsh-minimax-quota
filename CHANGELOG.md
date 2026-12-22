@@ -2,6 +2,12 @@
 
 本项目遵循 [Keep a Changelog](https://keepachangelog.com/zh-CN/1.1.0/) 的结构，版本号遵循 [Semantic Versioning](https://semver.org/lang/zh-CN/)。
 
+## [Unreleased]
+
+### Documentation
+
+- 添加真实 DSH Desktop 功能截图（详情面板与底部读数），新增 `screenshots.json` 供插件市场读取，并在中英文 README 中展示。
+
 ## [1.0.3] - 2026-12-22
 
 ### Changed

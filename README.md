@@ -9,6 +9,8 @@
 
 > 非官方社区插件，与 MiniMax、DeepSeek 无隶属或背书关系。「MiniMax」「DeepSeek」是其各自权利人的商标。
 
+![MiniMax 套餐余量：输入框下方的剩余读数与展开后的详情面板](https://raw.githubusercontent.com/jiangyuyi/dsh-minimax-quota/main/assets/screenshots/minimax-quota-popover.png)
+
 ## 功能
 
 - **一眼看到剩余额度**：紧凑显示 `MiniMax · 5 小时 [余量条] 剩 100% · 周 [余量条] 剩 40%`，明确表示「剩余」，不是已用量。

@@ -9,6 +9,8 @@ A community plugin for [DeepSeek Harness](https://github.com/deepseek-ai/deepsee
 
 > Unofficial community project, not affiliated with or endorsed by MiniMax or DeepSeek. MiniMax and DeepSeek are trademarks of their respective owners.
 
+![MiniMax quota: the remaining reading below the composer and the expanded details popover](https://raw.githubusercontent.com/jiangyuyi/dsh-minimax-quota/main/assets/screenshots/minimax-quota-popover.png)
+
 ## Features
 
 - **Remaining quota at a glance**: a compact composer-dock reading such as `MiniMax · 5h [bar] 100% left · Week [bar] 40% left`. The wording explicitly means remaining, not used.
