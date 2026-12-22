@@ -2,6 +2,16 @@
 
 本项目遵循 [Keep a Changelog](https://keepachangelog.com/zh-CN/1.1.0/) 的结构，版本号遵循 [Semantic Versioning](https://semver.org/lang/zh-CN/)。
 
+## [1.0.3] - 2026-12-22
+
+### Changed
+
+- 移除 `engines.dsh` 版本范围，不再在插件清单层限制 DSH 版本。项目没有声明 DSH 的 `peerDependencies`，因此清单层对 DSH 版本不设门槛；`engines.node` 仍保留 `>=20`。
+- `0.3.0-rc.3` 与 `0.3.0-rc.4` 仍是当前已在本地验证的版本，其他版本尚未实测，欢迎反馈兼容结果。
+- README 的安装链接与兼容性说明同步到 `v1.0.3`。
+
+> `1.0.2` 曾短暂收窄为仅支持 `0.3.0-rc.3 || 0.3.0-rc.4`，已被本版本取代。
+
 ## [1.0.2] - 2026-12-22
 
 ### Changed

@@ -1,6 +1,6 @@
 {
   "name": "@jiangyuyi/dsh-minimax-quota",
-  "version": "1.0.2",
+  "version": "1.0.3",
   "description": "Shows the MiniMax subscription's remaining 5-hour and weekly quotas below the DeepSeek Harness composer when a MiniMax-routed model is selected.",
   "type": "module",
   "license": "MIT",
@@ -23,7 +23,6 @@
     "usage"
   ],
   "engines": {
-    "dsh": "0.3.0-rc.3 || 0.3.0-rc.4",
     "node": ">=20"
   },
   "exports": {
