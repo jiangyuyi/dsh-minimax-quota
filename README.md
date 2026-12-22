@@ -21,7 +21,7 @@
 
 ## 环境要求
 
-- DeepSeek Harness **`0.3.0-rc.3`** 所在版本线（`engines.dsh: ^0.3.0-rc.3`）。其他版本尚未实测，欢迎反馈兼容结果。
+- DeepSeek Harness **`0.3.0-rc.3`** 或 **`0.3.0-rc.4`**（`engines.dsh: 0.3.0-rc.3 || 0.3.0-rc.4`）。这两个版本均已在本地验证；其他版本未声明兼容。
 - 已在 DSH 中配置 MiniMax 提供方（如 `minimax-cn`），并使用该提供方的 `apiKeyEnv` 引用保存套餐订阅 Key。
 - 插件侧仅使用 Node.js 内置能力；开发测试要求 Node.js 20 或更新版本。
 
@@ -34,7 +34,7 @@
 当前版本发布在 [GitHub Releases](https://github.com/jiangyuyi/dsh-minimax-quota/releases)。在 `dsh web` 或自定义 profile 中可直接安装发布的 tarball：
 
 ```sh
-dsh plugin --profile web add https://github.com/jiangyuyi/dsh-minimax-quota/releases/download/v1.0.1/jiangyuyi-dsh-minimax-quota-1.0.1.tgz
+dsh plugin --profile web add https://github.com/jiangyuyi/dsh-minimax-quota/releases/download/v1.0.2/jiangyuyi-dsh-minimax-quota-1.0.2.tgz
 ```
 
 把 `web` 换成你的 profile 名称。**DSH Desktop 的 `desktop` profile 由应用管理**：请在桌面端「插件 → 添加插件」中选择本地插件目录，或按应用提供的安装入口操作。
@@ -97,7 +97,7 @@ bundle 的 Host 行支持以下可选配置：
 
 自动发现用到的 Host 事实：
 
-- 本插件适配的打包版 DSH 0.3.0-rc.3 没有把同步配置服务作为可选的 `ctx.config` 暴露；Host 会先从已挂载的 Loader 读取 `llm-pi-ai` 行解析后的提供方声明，仅查看路由 id 与 `apiKeyEnv` 引用名。
+- 本插件适配的打包版 DSH 0.3.0-rc.3 / 0.3.0-rc.4 没有把同步配置服务作为可选的 `ctx.config` 暴露；Host 会先从已挂载的 Loader 读取 `llm-pi-ai` 行解析后的提供方声明，仅查看路由 id 与 `apiKeyEnv` 引用名。
 - 提供方路由和凭据引用名由 DSH 自己的模型设置管理，插件不会改写它们。
 
 ## 兼容性
@@ -131,7 +131,7 @@ CI 在 Ubuntu（Node 20/22）和 Windows（Node 22）上执行检查、测试及
 
 ### 真机验证边界
 
-- 已在本机 DSH Desktop `0.3.0-rc.3` 中实际确认：选择 `minimax-cn` 的 `DeepSeek-Flash` 时输入框底部出现真实套餐读数（例如 5 小时剩 100%、周剩 22%），并随使用自动刷新；Host 凭据解析、成功缓存与归一化均在运行中的 DSH 调用过。
+- 已在本机 DSH Desktop `0.3.0-rc.3` 与 `0.3.0-rc.4` 中验证：选择 `minimax-cn` 的 `DeepSeek-Flash` 时输入框底部出现真实套餐读数（例如 5 小时剩 100%、周剩 22%），并随使用自动刷新；Host 凭据解析、成功缓存与归一化均在运行中的 DSH 调用过。
 - 已在亮色主题的 DSH Desktop 实机点击验证：点击最右侧箭头或读数主体都能展开详情，再次点击箭头收起；面板内「刷新」会更新获取时间与倒计时，按 `Escape` 收起并回到触发按钮。箭头用于展开/收起详情，展开时向上翻转。
 - 不同主题、窄屏、软键盘布局以及重试/过期状态主要通过静态复核，欢迎实机反馈。
 - 跨平台的行为测试由 CI 覆盖；插件只在 Windows 的 DSH Desktop 实机运行过，macOS/Linux 和旧版 DSH 尚未验证。

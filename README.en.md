@@ -21,7 +21,7 @@ A community plugin for [DeepSeek Harness](https://github.com/deepseek-ai/deepsee
 
 ## Requirements
 
-- DeepSeek Harness on the **`0.3.0-rc.3`** release line (`engines.dsh: ^0.3.0-rc.3`). Other versions have not been tested yet.
+- DeepSeek Harness **`0.3.0-rc.3`** or **`0.3.0-rc.4`** (`engines.dsh: 0.3.0-rc.3 || 0.3.0-rc.4`). Both versions were verified locally; other versions are not declared compatible.
 - A MiniMax provider route (for example `minimax-cn`) configured in DSH with the subscription key referenced by its `apiKeyEnv`.
 - Node.js 20+ only for development tests; the plugin itself uses only host-provided and built-in capabilities.
 
@@ -34,7 +34,7 @@ Quota windows depend on the MiniMax plan and model. This plugin displays what Mi
 Download the prebuilt package from [GitHub Releases](https://github.com/jiangyuyi/dsh-minimax-quota/releases) through DSH, or add the asset to a `dsh web` / custom profile:
 
 ```sh
-dsh plugin --profile web add https://github.com/jiangyuyi/dsh-minimax-quota/releases/download/v1.0.1/jiangyuyi-dsh-minimax-quota-1.0.1.tgz
+dsh plugin --profile web add https://github.com/jiangyuyi/dsh-minimax-quota/releases/download/v1.0.2/jiangyuyi-dsh-minimax-quota-1.0.2.tgz
 ```
 
 Replace `web` with your profile name. **DSH Desktop manages its own `desktop` profile**: use its Plugins → Add plugin UI and select the local package directory.
@@ -84,7 +84,7 @@ Optional Host-row configuration:
     # apiKeyEnv: MINIMAX_CN_API_KEY
 ```
 
-On the packaged DSH 0.3.0-rc.3 build, the synced-config service is not exposed as an optional `ctx.config`. The Host therefore reads the resolved provider declarations from the mounted Loader's `llm-pi-ai` entry and inspects only route ids and `apiKeyEnv` reference names. DSH remains the owner of provider routes and credentials; the plugin never rewrites them.
+On the packaged DSH 0.3.0-rc.3 / 0.3.0-rc.4 builds, the synced-config service is not exposed as an optional `ctx.config`. The Host therefore reads the resolved provider declarations from the mounted Loader's `llm-pi-ai` entry and inspects only route ids and `apiKeyEnv` reference names. DSH remains the owner of provider routes and credentials; the plugin never rewrites them.
 
 ## Compatibility
 
@@ -110,7 +110,7 @@ The suite uses Node's built-in `node:test`: 11 response-normalization tests and 
 
 ### Verification scope
 
-- Live-tested on Windows in DSH Desktop `0.3.0-rc.3`: selecting `minimax-cn` / `DeepSeek-Flash` shows real subscription readings (for example, 100% remaining in the 5-hour window and 22% remaining weekly), updating automatically as usage is consumed.
+- Live-tested on Windows in DSH Desktop `0.3.0-rc.3` and `0.3.0-rc.4`: selecting `minimax-cn` / `DeepSeek-Flash` shows real subscription readings (for example, 100% remaining in the 5-hour window and 22% remaining weekly), updating automatically as usage is consumed.
 - Live-checked in DSH Desktop with the light theme: clicking either the rightmost chevron or the quota reading opens the details popover; clicking the rotated chevron again collapses it. The Refresh button updates the fetch time and countdowns, and Escape closes the popover and returns to the trigger. The chevron is the expand/collapse indicator and flips upward while the panel is open.
 - Dark theme, narrow screens, soft-keyboard layout, and error/stale states were mainly reviewed statically. Feedback from real-device runs is welcome.
 

@@ -2,6 +2,13 @@
 
 本项目遵循 [Keep a Changelog](https://keepachangelog.com/zh-CN/1.1.0/) 的结构，版本号遵循 [Semantic Versioning](https://semver.org/lang/zh-CN/)。
 
+## [1.0.2] - 2026-12-22
+
+### Changed
+
+- 将 `engines.dsh` 从 `^0.3.0-rc.3` 收窄为 `0.3.0-rc.3 || 0.3.0-rc.4`，只声明这两个已在本地验证的 DSH 版本；`0.3.0-rc.5`、正式版及其他版本不再落入支持范围。
+- README 的安装链接与兼容性说明同步到 `v1.0.2`。
+
 ## [1.0.1] - 2026-12-21
 
 ### Fixed
